@@ -214,5 +214,23 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "lucas",
+    "platform": "ios",
+    "profile": "Home gardener, 45, reads Brazilian Portuguese, careful with money.",
+    "goal": "Find out what the app does and whether it is worth paying for.",
+    "locale": "pt-BR",
+    "geo": [-23.5505, -46.6333],
+    "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "light"}
+  },
+  {
+    "id": "mei",
+    "platform": "ios",
+    "profile": "Retired teacher, 78, reads Traditional Chinese, the largest accessibility text on a small iPhone.",
+    "goal": "Complete one task: every button must stay readable and reachable.",
+    "locale": "zh-TW",
+    "geo": [25.033, 121.5654],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
   }
 ]
