@@ -16,8 +16,7 @@
 
 <sub>[English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · Español · [Português](../pt-BR/README.md) · [Tiếng Việt](../vi/README.md) · [Türkçe](../tr/README.md) · [Deutsch](../de/README.md) · [हिन्दी](../hi/README.md) · [한국어](../ko/README.md) · [العربية](../ar/README.md) · [Русский](../ru/README.md) · [Bahasa Indonesia](../id/README.md) · [Italiano](../it/README.md)</sub>
 
-<a href="https://www.linkedin.com/in/pierre-raffalli/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/linkedin-follow-dark.svg"><img src="../../assets/linkedin-follow-light.svg" alt="Follow Pierre Raffalli on LinkedIn" width="160" height="54"></picture></a>
-<a href="https://discord.gg/WuaCANscr8"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/discord-join-dark.svg"><img src="../../assets/discord-join-light.svg" alt="Join us on Discord" width="160" height="54"></picture></a><br>
+<a href="https://www.linkedin.com/in/pierre-raffalli/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/linkedin-follow-dark.svg"><img src="../../assets/linkedin-follow-light.svg" alt="Follow Pierre Raffalli on LinkedIn" width="160" height="54"></picture></a><br>
 <a href="https://trendshift.io/repositories/371956?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-371956" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/371956/daily?language=Python" alt="pierridotite%2Fmobile-agent-testers | Trendshift" width="250" height="55"/></a>
 <a href="https://trendshift.io/repositories/371956?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-371956" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/371956/daily" alt="pierridotite%2Fmobile-agent-testers | Trendshift" width="250" height="55"/></a>
 
@@ -128,7 +127,7 @@ En LocalSend, 34 de los 46 errores no tenían nada que ver con el tamaño del te
 
 ## Contribuir
 
-[Hay issues listas para tomar](https://github.com/pierridotite/mobile-agent-testers/issues/9), algunas de ellas [good first issues](https://github.com/pierridotite/mobile-agent-testers/labels/good%20first%20issue): nuevas personas, otro CLI de agente, GitLab CI, traducciones. Comenta en la que tomes para que dos personas no hagan lo mismo. [CONTRIBUTING.md](../../CONTRIBUTING.md) dice por dónde empieza cada una y cómo probarla sin conexión. ¿Te fusionaron un pull request o lo probaste en tu app? [Muestra tu trabajo](../../docs/share.md). Preguntas: [Discord](https://discord.gg/WuaCANscr8).
+[Hay issues listas para tomar](https://github.com/pierridotite/mobile-agent-testers/issues/9), algunas de ellas [good first issues](https://github.com/pierridotite/mobile-agent-testers/labels/good%20first%20issue): nuevas personas, otro CLI de agente, GitLab CI, traducciones. Comenta en la que tomes para que dos personas no hagan lo mismo. [CONTRIBUTING.md](../../CONTRIBUTING.md) dice por dónde empieza cada una y cómo probarla sin conexión. ¿Te fusionaron un pull request o lo probaste en tu app? [Muestra tu trabajo](../../docs/share.md).
 
 ## Versión alojada para equipos (en estudio)
 
@@ -152,4 +151,4 @@ Gracias a todas las personas que han contribuido. ¿Quieres ayudar? [Empieza aqu
 
 <a href="https://github.com/pierridotite/mobile-agent-testers/graphs/contributors"><img src="https://contrib.rocks/image?repo=pierridotite/mobile-agent-testers" alt="Contributors" /></a>
 
-Hecho por Pierre Raffalli · [LinkedIn](https://www.linkedin.com/in/pierre-raffalli/) · [GitHub](https://github.com/pierridotite) · [Discord](https://discord.gg/WuaCANscr8) · licencia MIT
+Hecho por Pierre Raffalli · [LinkedIn](https://www.linkedin.com/in/pierre-raffalli/) · [GitHub](https://github.com/pierridotite) · licencia MIT

@@ -16,8 +16,7 @@
 
 <sub>[English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [Español](../es/README.md) · [Português](../pt-BR/README.md) · Tiếng Việt · [Türkçe](../tr/README.md) · [Deutsch](../de/README.md) · [हिन्दी](../hi/README.md) · [한국어](../ko/README.md) · [العربية](../ar/README.md) · [Русский](../ru/README.md) · [Bahasa Indonesia](../id/README.md) · [Italiano](../it/README.md)</sub>
 
-<a href="https://www.linkedin.com/in/pierre-raffalli/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/linkedin-follow-dark.svg"><img src="../../assets/linkedin-follow-light.svg" alt="Follow Pierre Raffalli on LinkedIn" width="160" height="54"></picture></a>
-<a href="https://discord.gg/WuaCANscr8"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/discord-join-dark.svg"><img src="../../assets/discord-join-light.svg" alt="Join us on Discord" width="160" height="54"></picture></a><br>
+<a href="https://www.linkedin.com/in/pierre-raffalli/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/linkedin-follow-dark.svg"><img src="../../assets/linkedin-follow-light.svg" alt="Follow Pierre Raffalli on LinkedIn" width="160" height="54"></picture></a><br>
 <a href="https://trendshift.io/repositories/371956?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-371956" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/371956/daily?language=Python" alt="pierridotite%2Fmobile-agent-testers | Trendshift" width="250" height="55"/></a>
 <a href="https://trendshift.io/repositories/371956?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-371956" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/371956/daily" alt="pierridotite%2Fmobile-agent-testers | Trendshift" width="250" height="55"/></a>
 
@@ -129,7 +128,7 @@ Các lần chạy thật trên các ứng dụng mã nguồn mở, không gài s
 
 ## Đóng góp
 
-[Có các issue đang chờ người nhận](https://github.com/pierridotite/mobile-agent-testers/issues/9), một số là [good first issue](https://github.com/pierridotite/mobile-agent-testers/labels/good%20first%20issue): persona mới, một agent CLI khác, GitLab CI, bản dịch. Hãy bình luận vào issue bạn nhận để hai người không làm trùng nhau. [CONTRIBUTING.md](../../CONTRIBUTING.md) cho biết mỗi việc bắt đầu từ đâu và cách test ngoại tuyến. Pull request của bạn đã được merge, hay bạn đã chạy nó trên ứng dụng của mình? [Hãy giới thiệu việc bạn làm](../../docs/share.md). Câu hỏi: [Discord](https://discord.gg/WuaCANscr8).
+[Có các issue đang chờ người nhận](https://github.com/pierridotite/mobile-agent-testers/issues/9), một số là [good first issue](https://github.com/pierridotite/mobile-agent-testers/labels/good%20first%20issue): persona mới, một agent CLI khác, GitLab CI, bản dịch. Hãy bình luận vào issue bạn nhận để hai người không làm trùng nhau. [CONTRIBUTING.md](../../CONTRIBUTING.md) cho biết mỗi việc bắt đầu từ đâu và cách test ngoại tuyến. Pull request của bạn đã được merge, hay bạn đã chạy nó trên ứng dụng của mình? [Hãy giới thiệu việc bạn làm](../../docs/share.md).
 
 ## Phiên bản hosted cho nhóm (đang thăm dò)
 
@@ -153,4 +152,4 @@ Cảm ơn tất cả những người đã đóng góp. Muốn giúp một tay? 
 
 <a href="https://github.com/pierridotite/mobile-agent-testers/graphs/contributors"><img src="https://contrib.rocks/image?repo=pierridotite/mobile-agent-testers" alt="Contributors" /></a>
 
-Được làm bởi Pierre Raffalli · [LinkedIn](https://www.linkedin.com/in/pierre-raffalli/) · [GitHub](https://github.com/pierridotite) · [Discord](https://discord.gg/WuaCANscr8) · Giấy phép MIT
+Được làm bởi Pierre Raffalli · [LinkedIn](https://www.linkedin.com/in/pierre-raffalli/) · [GitHub](https://github.com/pierridotite) · Giấy phép MIT

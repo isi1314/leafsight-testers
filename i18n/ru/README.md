@@ -16,8 +16,7 @@
 
 <sub>[English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [Español](../es/README.md) · [Português](../pt-BR/README.md) · [Tiếng Việt](../vi/README.md) · [Türkçe](../tr/README.md) · [Deutsch](../de/README.md) · [हिन्दी](../hi/README.md) · [한국어](../ko/README.md) · [العربية](../ar/README.md) · Русский · [Bahasa Indonesia](../id/README.md) · [Italiano](../it/README.md)</sub>
 
-<a href="https://www.linkedin.com/in/pierre-raffalli/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/linkedin-follow-dark.svg"><img src="../../assets/linkedin-follow-light.svg" alt="Follow Pierre Raffalli on LinkedIn" width="160" height="54"></picture></a>
-<a href="https://discord.gg/WuaCANscr8"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/discord-join-dark.svg"><img src="../../assets/discord-join-light.svg" alt="Join us on Discord" width="160" height="54"></picture></a><br>
+<a href="https://www.linkedin.com/in/pierre-raffalli/"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/linkedin-follow-dark.svg"><img src="../../assets/linkedin-follow-light.svg" alt="Follow Pierre Raffalli on LinkedIn" width="160" height="54"></picture></a><br>
 <a href="https://trendshift.io/repositories/371956?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-371956" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/371956/daily?language=Python" alt="pierridotite%2Fmobile-agent-testers | Trendshift" width="250" height="55"/></a>
 <a href="https://trendshift.io/repositories/371956?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-371956" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/371956/daily" alt="pierridotite%2Fmobile-agent-testers | Trendshift" width="250" height="55"/></a>
 
@@ -123,7 +122,7 @@ gh workflow run agent-testers.yml -f source_repo=you/app -f app_id=com.you.app \
 
 ## Участие
 
-[Issues готовы к работе](https://github.com/pierridotite/mobile-agent-testers/issues/9), некоторые из них — [good first issues](https://github.com/pierridotite/mobile-agent-testers/labels/good%20first%20issue): новые персоны, другой агентский CLI, GitLab CI, переводы. Прокомментируйте тот, который берёте, чтобы двое не делали одно и то же. [CONTRIBUTING.md](../../CONTRIBUTING.md) говорит, с чего начать каждому и как тестировать офлайн. Смержили pull request или прогнали на своём приложении? [Покажите свою работу](../../docs/share.md). Вопросы: [Discord](https://discord.gg/WuaCANscr8).
+[Issues готовы к работе](https://github.com/pierridotite/mobile-agent-testers/issues/9), некоторые из них — [good first issues](https://github.com/pierridotite/mobile-agent-testers/labels/good%20first%20issue): новые персоны, другой агентский CLI, GitLab CI, переводы. Прокомментируйте тот, который берёте, чтобы двое не делали одно и то же. [CONTRIBUTING.md](../../CONTRIBUTING.md) говорит, с чего начать каждому и как тестировать офлайн. Смержили pull request или прогнали на своём приложении? [Покажите свою работу](../../docs/share.md).
 
 ## Хостинг для команд (в разработке)
 
@@ -147,4 +146,4 @@ Workflow здесь остаётся бесплатным, с открытым �
 
 <a href="https://github.com/pierridotite/mobile-agent-testers/graphs/contributors"><img src="https://contrib.rocks/image?repo=pierridotite/mobile-agent-testers" alt="Contributors" /></a>
 
-Сделано Pierre Raffalli · [LinkedIn](https://www.linkedin.com/in/pierre-raffalli/) · [GitHub](https://github.com/pierridotite) · [Discord](https://discord.gg/WuaCANscr8) · Лицензия MIT
+Сделано Pierre Raffalli · [LinkedIn](https://www.linkedin.com/in/pierre-raffalli/) · [GitHub](https://github.com/pierridotite) · Лицензия MIT

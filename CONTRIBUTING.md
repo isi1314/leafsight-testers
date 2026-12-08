@@ -69,7 +69,7 @@ The demo app has [11 planted bugs](demo-app/BUGS.md), so it makes a small benchm
 
 ## After your pull request merges
 
-Show it. Post what you built on Reddit, X, LinkedIn or your blog, in your own words: you did the work, it is yours to present. [docs/share.md](docs/share.md) has the video and the images you can reuse, a badge, and a list where you add your link. Drop the link on [Discord](https://discord.gg/WuaCANscr8) too, so the others see it.
+Show it. Post what you built on Reddit, X, LinkedIn or your blog, in your own words: you did the work, it is yours to present. [docs/share.md](docs/share.md) has the video and the images you can reuse, a badge, and a list where you add your link.
 
 ## Questions
 
